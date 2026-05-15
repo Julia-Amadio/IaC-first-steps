@@ -1,0 +1,40 @@
+# --- TERRAFORM ---
+# Arquivos de estado (contém segredos e IPs em texto plano)
+*.tfstate
+*.tfstate.*
+.terraform.tfstate.lock.info
+
+# Diretório de plugins e módulos (binários pesados que o 'init' baixa)
+.terraform/
+
+# Arquivos de variáveis (pode armazenar IPs ou senhas no futuro)
+*.tfvars
+*.tfvars.json
+override.tf
+override.tf.json
+
+# --- ANSIBLE ---
+# Arquivos de retry e logs de execução
+*.retry
+ansible.log
+
+# Inventários locais ou arquivos com credenciais
+inventory.ini
+ansible_vault_pass.txt
+
+# --- AWS & SISTEMA ---
+# Credenciais da AWS CLI (caso sejam copiados por engano para o diretório)
+.aws/
+credentials
+access_keys.csv
+
+# Chaves SSH Privadas (caso seja necessário usá-las novamente)
+*.pem
+*.pub
+aws_estudos
+
+# Arquivos temporários do SO e editores
+.DS_Store
+.vscode/
+.idea/
+*.swp
